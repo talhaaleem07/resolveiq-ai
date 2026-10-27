@@ -1,0 +1,22 @@
+# Environment variables & secrets
+.env
+
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pytest_cache/
+
+# Streamlit internal secrets and cache
+.streamlit/secrets.toml
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini

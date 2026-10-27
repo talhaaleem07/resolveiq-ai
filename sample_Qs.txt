@@ -1,0 +1,4 @@
+"PostgreSQL database mein 'password authentication failed for user postgres' aa raha hai."
+"Mera VPN connect ho raha hai lekin company ke internal portals open nahi ho rahe."
+"Docker container crash ho raha hai with Exit Code 137."
+"Office ka printer network par detect nahi ho raha."
